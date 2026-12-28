@@ -8,7 +8,7 @@ INTEGRANTES:
 1. Anthony Leonardo Cajas Hidalgo (Integrante 1 - Modelo AVL)
 2. Joy Benjamin Rivera Moran (Integrante 2 - Panel Arbol GUI)
 3. Mao Tsetung Rosero Duran (Integrante 3 - Ventana y Controles GUI)
-4. Nombres y Apellidos (Integrante 4 - Controlador y Animacion)
+4. Esteban Alejandro Chavez Erazo (Integrante 4 - Controlador y Animacion)
 5. Mateo José Cedeño Muñoz (Integrante 5 - Javadoc y Teoria)
 6. Nombres y Apellidos (Integrante 6 - Manual y Pruebas)
 

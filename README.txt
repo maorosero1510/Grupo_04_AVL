@@ -10,7 +10,7 @@ INTEGRANTES:
 3. Mao Tsetung Rosero Duran (Integrante 3 - Ventana y Controles GUI)
 4. Esteban Alejandro Chavez Erazo (Integrante 4 - Controlador y Animacion)
 5. Mateo José Cedeño Muñoz (Integrante 5 - Javadoc y Teoria)
-6. Nombres y Apellidos (Integrante 6 - Manual y Pruebas)
+6. Anthony Joel Ramirez Lomas (Integrante 6 - Manual y Pruebas)
 
 REQUISITOS DE EJECUCION:
 - Java JDK 17 o superior.

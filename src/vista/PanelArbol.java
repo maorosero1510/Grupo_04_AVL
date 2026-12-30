@@ -9,25 +9,14 @@ import javax.swing.*;
 /**
  * Panel que dibuja el árbol AVL: nodos, aristas, factores de equilibrio,
  * nodo desequilibrado en rojo y el movimiento de los nodos con flechas.
- * No depende del modelo: recibe listas de {@link Nodo}. El tiempo de la
- * animación (velocidad y pausa) lo maneja quien llama a {@link #setProgreso}.
  */
 public class PanelArbol extends JPanel {
 
-    /** Fotografía de un nodo en un instante dado. */
     public static class Nodo {
-        /** Clave del nodo. */
         public final int clave;
-        /** Clave del padre, o null si es la raíz. */
         public final Integer padre;
-        /** Factor de equilibrio. */
         public final int fe;
 
-        /**
-         * @param clave clave del nodo
-         * @param padre clave del padre, o null si es la raíz
-         * @param fe factor de equilibrio
-         */
         public Nodo(int clave, Integer padre, int fe) {
             this.clave = clave;
             this.padre = padre;
@@ -55,7 +44,6 @@ public class PanelArbol extends JPanel {
 
     /**
      * Muestra un árbol sin animación.
-     * @param nodos todos los nodos del árbol
      */
     public void mostrar(List<Nodo> nodos) {
         antes = indexar(nodos);
@@ -63,12 +51,7 @@ public class PanelArbol extends JPanel {
         progreso = 1.0;
         actualizar();
     }
-    /**
-     * Prepara una animación entre dos estados. Una rotación doble se anima
-     * con dos llamadas, una por cada rotación simple.
-     * @param inicio árbol antes del movimiento
-     * @param fin árbol después del movimiento
-     */
+    /*Prepara una animación entre dos estados. Una rotación doble se anima*/
     public void prepararTransicion(List<Nodo> inicio, List<Nodo> fin) {
         antes = indexar(inicio);
         despues = indexar(fin);
@@ -76,19 +59,13 @@ public class PanelArbol extends JPanel {
         actualizar();
     }
 
-    /**
-     * Avanza la animación preparada.
-     * @param t avance entre 0 (inicio) y 1 (final)
-     */
+    /*Avanza la animación preparada.*/
     public void setProgreso(double t) {
         progreso = Math.max(0, Math.min(1, t));
         lienzo.repaint();
     }
 
-    /**
-     * Marca en rojo un nodo.
-     * @param clave clave del nodo desequilibrado, o null para quitar la marca
-     */
+    /*Marca en rojo un nodo.*/
     public void setDesequilibrado(Integer clave) {
         desequilibrado = clave;
         lienzo.repaint();
